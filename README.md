@@ -2,7 +2,7 @@
 
 실시간 웹 크롤링 기반의 **맞춤형 채용 공고 매칭**과 LLM 기반의 **원클릭 자기소개서 교정**을 지원하는 모바일 최적화 취업 지원 AI 에이전트 웹 애플리케이션입니다.
 
-- **🌐 Live Demo (실제 서비스 링크):** [https://vercel.app](https://project-three-psi-68.vercel.app/)
+- **🌐 Live Demo (실제 서비스 링크):** [https://project-three-psi-68.vercel.app/](https://project-three-psi-68.vercel.app/)
 - **👤 개발자:** 스마트콘텐츠학과 2017151056 이광호
 - **📄 최종 발표자료:** 저장소 내 업로드된 `취업지원ai에이전트 서비스.pdf` 및 `.pptx` 파일 참고
 
